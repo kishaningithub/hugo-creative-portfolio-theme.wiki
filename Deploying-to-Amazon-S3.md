@@ -1,4 +1,4 @@
-Personally, I have successfully deployed the `exampleSite` in amazon s3. Here is the link
+I have successfully deployed the `exampleSite` in amazon s3. Here is the link
 
 http://hugo-creative-portfolio.s3-website-us-east-1.amazonaws.com/
 
